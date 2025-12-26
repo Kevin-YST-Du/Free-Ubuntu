@@ -1,4 +1,4 @@
-name: RDP-Windows11
+name: RDP-Ubuntu
 on:
   workflow_dispatch:
 
